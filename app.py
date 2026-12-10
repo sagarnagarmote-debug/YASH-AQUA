@@ -14,6 +14,7 @@ st.header("Our Products")
 
 st.write("20 Litre Water Jar")
 
-st.write("price: ₹40")
+price = 40
+st.write("price:₹ , price)
 
 st.button("Order Now")
