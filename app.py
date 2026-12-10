@@ -1,0 +1,17 @@
+
+import streamlit as st
+
+st.set_page_config(page_title="YASH AQUA", page_icon="💧")
+
+st.title("💧 YASH AQUA")
+st.subheader("Pure Water, Doorstep Delivery")
+
+st.write("Welcome to YASH AQUA")
+
+st.divider()
+
+st.header("Our Products")
+
+st.write("20 Litre Water Jar")
+
+st.button("Order Now")
