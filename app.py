@@ -20,4 +20,5 @@ total = price * quantity
 st.write("price: ₹" , price)
 st.write("Total Bill: ₹",total)
 
-st.button("Order Now")
+if st.button("Oder Now):
+             st.sucess("Your order is received!")
