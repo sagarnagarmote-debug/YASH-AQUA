@@ -12,7 +12,7 @@ st.divider()
 st.header("Our Products")
 
 st.write("20 Litre Water Jar")
-cstomer_name = st.text_input("Enter Your Name")
+customer_name = st.text_input("Enter Your Name")
 
 st.write("Customer Name:",customer_name)
 
