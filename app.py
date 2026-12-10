@@ -18,7 +18,7 @@ st.write("Customer Name:",customer_name)
 
 price = 40
 quantity = st.number_input("Select Jar Quantity", min_value=1, max_value=20, value=1)
-quantity = st.number_input("Select Jar Quantity", min_value=1, max_value=20, value=1)
+
 total = price * quantity
 st.write("price: ₹" , price)
 st.write("Total Bill: ₹",total)
