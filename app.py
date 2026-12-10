@@ -16,6 +16,8 @@ st.write("20 Litre Water Jar")
 
 price = 40
 quantity = 5
+total = price * quantity
 st.write("price: ₹" , price)
+st.write("Total Bill: ₹",total)
 
 st.button("Order Now")
