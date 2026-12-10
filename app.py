@@ -14,4 +14,6 @@ st.header("Our Products")
 
 st.write("20 Litre Water Jar")
 
+st.write("price: ₹40")
+
 st.button("Order Now")
