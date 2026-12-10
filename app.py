@@ -13,6 +13,9 @@ st.divider()
 st.header("Our Products")
 
 st.write("20 Litre Water Jar")
+customer_name =
+st.text_input("Enter Your Name")
+st.write(Customer Name:",customer_name)
 
 price = 40
 quantity = 5
