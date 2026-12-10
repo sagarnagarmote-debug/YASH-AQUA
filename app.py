@@ -21,5 +21,4 @@ st.write("price: ₹" , price)
 st.write("Total Bill: ₹",total)
 
 if st.button("Oder Now):
-             st.success("Your order 
-is received!")
+             st.success("Your order is received!")
