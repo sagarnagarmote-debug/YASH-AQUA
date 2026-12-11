@@ -25,7 +25,7 @@ if floor == "Ground Floor":
 elif floor == "First Floor":
   price = 50
 
-elif floor == "Second Foor":
+elif floor == "Second Floor":
   price = 60
 total = price * quantity
 st.write("price: ₹" , price)
