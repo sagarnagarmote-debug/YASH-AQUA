@@ -16,7 +16,7 @@ customer_name = st.text_input("Enter Your Name")
 
 st.write("Customer Name:",customer_name)
 
-price = 40
+
 quantity = st.number_input("Select Jar Quantity", min_value=1, max_value=20, value=1)
 floor = st.selectbox("Select Your Floor", ["Ground Floor", "First Floor", "Second Floor"])
 if floor == "Ground Floor":
