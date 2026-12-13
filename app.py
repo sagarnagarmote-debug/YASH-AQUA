@@ -2,8 +2,8 @@
 import streamlit as st
 st.set_page_config(page_title="YASH AQUA", page_icon="💧")
 
-st.title("💧 YASH AQUA")
-st.subheader("Pure Water, Doorstep Delivery")
+st.title("💧 Govind ENTERPRISES")
+st.subheader("Online Shopping - Water . Vegetables . Frits . Grocery")
 
 st.write("Welcome to YASH AQUA")
 
