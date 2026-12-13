@@ -33,5 +33,9 @@ st.write("Total Bill: ₹",total)
 
 if st.button("Order Now"):
   st.success("Your order is received!")
+  st.write("Select Your Category")
+  categories = ["Water", "Vegetables", "Fruits", "Grocery", "Home Appliances", "Other Products"]
+  selected_category = st.selectbox("Choose Category", categories)
+  st.write("You selected:", selected_category)
 
 
