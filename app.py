@@ -36,5 +36,6 @@ if st.button("Order Now"):
   categories = ["Water", "Vegetables", "Fruits", "Grocery", "Home Appliances", "Other Products"]
   selected_category = st.selectbox("Choose Category", categories)
   st.write("You selected:", selected_category)
+  
 
 
