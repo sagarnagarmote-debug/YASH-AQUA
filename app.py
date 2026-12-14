@@ -31,11 +31,13 @@ total = price * quantity
 st.write("price: ₹" , price)
 st.write("Total Bill: ₹",total)
 
+categories = ["Water", "Vegetables", "Fruits", "Grocery", "Home Appliances", "Other Products"]
+
+st.subheader("Shop by Category")
+
+selected_category = st.selectbox("Choose Category", categories)
+
+st.write("You selected:", selected_category)
+
 if st.button("Order Now"):
-  st.success("Your order is received!")
-  categories = ["Water", "Vegetables", "Fruits", "Grocery", "Home Appliances", "Other Products"]
-  selected_category = st.selectbox("Choose Category", categories)
-  st.write("You selected:", selected_category)
-  
-
-
+    st.success("Your order is received!")
