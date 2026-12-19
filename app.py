@@ -1,6 +1,6 @@
 
 import streamlit as st
-st.set_page_config(page_title="YASH AQUA", page_icon="💧")
+st.set_page_config(page_title="GOVIND ENTERPRISES", page_icon="💧")
 
 st.title("💧 Govind ENTERPRISES")
 st.subheader("Online Shopping - Water . Vegetables . Frits . Grocery")
