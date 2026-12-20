@@ -44,7 +44,7 @@ if selected_category == "Water":
 
     st.subheader("Total Bill")
     st.write("Total Bill: ₹", total)
-    mobile_no = st.text_input("Enter Mobile Number")
+    [20/12, 5:14 pm] GE: mobile_no = st.text_input("Enter Mobile Number")
     address =st.text_input("Enter Your Address")
     
     st.warning("Please enter your name")
@@ -52,3 +52,13 @@ if selected_category == "Water":
     st.warning("Please select at least one product")
         else:
     st.success("Your order is received!")
+[20/12, 5:15 pm] +91 98608 77707: mobile_no = st.text_input("Enter Mobile Number")
+address = st.text_input("Enter Your Address")
+
+if st.button("Order Now"):
+    if customer_name.strip() == "":
+        st.warning("Please enter your name")
+    elif total == 0:
+        st.warning("Please select at least one product")
+    else:
+        st.success("Your order is received!")
