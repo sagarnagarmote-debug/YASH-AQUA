@@ -44,13 +44,10 @@ if selected_category == "Water":
 
     st.subheader("Total Bill")
     st.write("Total Bill: ₹", total)
-    mobile_no= 
+    mobile_no =
     st.text_input("Enter Mobile Number")
-    address=
+    address =
     st.text_input("Enter Your Address")
-
-    if st.button("Order Now"):
-        if customer_name.strip() == "":
             st.warning("Please enter your name")
         elif total == 0:
             st.warning("Please select at least one product")
