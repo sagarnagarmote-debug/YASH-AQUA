@@ -44,7 +44,7 @@ if selected_category == "Water":
 
     st.subheader("Total Bill")
     st.write("Total Bill: ₹", total)
-    [20/12, 5:14 pm] GE: mobile_no = st.text_input("Enter Mobile Number")
+    mobile_no = st.text_input("Enter Mobile Number")
     address =st.text_input("Enter Your Address")
     
     st.warning("Please enter your name")
