@@ -1,6 +1,6 @@
 
 import streamlit as st
-import request
+import requests
 st.set_page_config(page_title="GOVIND ENTERPRISES", page_icon="💧")
 
 st.title("💧 GOVIND ENTERPRISES")
