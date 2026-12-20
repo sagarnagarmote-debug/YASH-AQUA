@@ -1,6 +1,9 @@
 
 import streamlit as st
 import requests
+SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwjU29Ev9RbbdEIAwzY_En06nl-i1sliUxtwxB0oMqZpO0VvZJ274PF_U0_dzbhqM2itw/exec"
+SECRET_TOKEN = "mozariArviCHeaken#489salgaonkar*&+-64@@##owNFge";
+
 st.set_page_config(page_title="GOVIND ENTERPRISES", page_icon="💧")
 
 st.title("💧 GOVIND ENTERPRISES")
@@ -53,4 +56,27 @@ if st.button("Order Now"):
     elif total == 0:
         st.warning("Please select at least one product")
     else:
-        st.success("Your order is received!")
+        try:
+            order_data = {
+                "token": SECRET_TOKEN,
+                "customerId": "GE-" + str(int(time.time())),
+                "customerName": customer_name,
+                "mobileNo": mobile_no,
+                "address": address,
+                "orderDetails": "Water Order",
+                "totalBill": total
+            }
+
+            response = requests.post(
+                SCRIPT_URL,
+                json=order_data,
+                timeout=30
+            )
+
+            if "Saved" in response.text:
+                st.success("Your order is received and saved!")
+            else:
+                st.error("Order save failed: " + response.text)
+
+        except Exception as e:
+            st.error("Connection error: " + str(e))
