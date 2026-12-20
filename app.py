@@ -47,8 +47,8 @@ if selected_category == "Water":
     mobile_no = st.text_input("Enter Mobile Number")
     address =st.text_input("Enter Your Address")
     
-            st.warning("Please enter your name")
+    st.warning("Please enter your name")
         elif total == 0:
-            st.warning("Please select at least one product")
+    st.warning("Please select at least one product")
         else:
-            st.success("Your order is received!")
+    st.success("Your order is received!")
