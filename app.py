@@ -52,7 +52,7 @@ if selected_category == "Water":
     st.warning("Please select at least one product")
         else:
     st.success("Your order is received!")
-[20/12, 5:15 pm] +91 98608 77707: mobile_no = st.text_input("Enter Mobile Number")
+mobile_no = st.text_input("Enter Mobile Number")
 address = st.text_input("Enter Your Address")
 
 if st.button("Order Now"):
