@@ -49,6 +49,23 @@ if selected_category == "Water":
 
     st.write("20 Litre Cold Water Jar - ₹50")
     qty_cold = st.number_input("Cold Jar Quantity", min_value=0, max_value=100, value=0)
+    if st.button("Add to Cart"):
+        if qty_1l > 0:
+            add_to_cart("1 Litre Carton", 100, qty_1l)
+
+        if qty_500ml > 0:
+            add_to_cart("500 ml Carton", 130, qty_500ml)
+
+        if qty_normal > 0:
+            add_to_cart("Normal Water Jar", 30, qty_normal)
+
+        if qty_cold > 0:
+            add_to_cart("Cold Water Jar", 50, qty_cold)
+
+        if qty_1l + qty_500ml + qty_normal + qty_cold > 0:
+            st.success("Products added to Cart!")
+        else:
+            st.warning("Please select quantity first.")
 
     customer_name = st.text_input("Enter Your Name")
 
