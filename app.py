@@ -76,6 +76,21 @@ if selected_category == "Water":
     st.subheader("Total Bill")
     st.write("Total Bill: ₹", total)
     mobile_no = st.text_input("Enter Mobile Number")
+    st.subheader("My Shopping Cart")
+
+cart_total = 0
+
+for product, details in st.session_state.cart.items():
+    item_total = details["price"] * details["quantity"]
+    cart_total += item_total
+
+    st.write(
+        product,
+        " | Quantity:", details["quantity"],
+        " | Price: ₹", item_total
+    )
+
+st.write("Cart Total: ₹", cart_total)
 address = st.text_input("Enter Your Address")
 
 if st.button("Order Now"):
