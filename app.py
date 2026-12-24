@@ -1,5 +1,7 @@
 
 import streamlit as st
+if "cart" not in st.session_state:
+    st.session_state.cart = {}
 import requests
 import time
 SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwjU29Ev9RbbdEIAwzY_En06nl-i1sliUxtwxB0oMqZpO0VvZJ274PF_U0_dzbhqM2itw/exec"
