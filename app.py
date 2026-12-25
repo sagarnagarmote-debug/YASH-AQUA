@@ -13,7 +13,7 @@ def add_to_cart(product_name, price, quantity):
         }
 import requests
 import time
-SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwjU29Ev9RbbdEIAwzY_En06nl-i1sliUxtwxB0oMqZpO0VvZJ274PF_U0_dzbhqM2itw/exec"
+SCRIPT_URL = https://script.google.com/macros/s/AKfycbxqchV_TGbB_Ww4FnoB4fy88WkUx8s2JsFROs3ChWDg_8zvrF2176nXv2DDBhpNWzkKnA/exec
 SECRET_TOKEN = "mozariArviCHeaken#489salgaonkar*&+-64@@##owNFgekinngDDLJ56#&";
 st.set_page_config(page_title="GOVIND ENTERPRISES", page_icon="💧")
 
