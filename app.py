@@ -109,7 +109,7 @@ if st.button("Order Now"):
                 "orderDetails": "Water Order",
                 "totalBill": total
             }
-st.write("Google Sheet Response:", response.text)
+
             response = requests.post(
                 SCRIPT_URL,
                 json=order_data,
