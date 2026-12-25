@@ -115,7 +115,7 @@ if st.button("Order Now"):
                 json=order_data,
                 timeout=30
             )
-
+st.write("Google Sheet Response:", response.text)
             if "Saved" in response.text:
                 st.success("Your order is received and saved!")
             else:
