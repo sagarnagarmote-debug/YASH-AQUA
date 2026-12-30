@@ -16,7 +16,32 @@ import time
 SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxqchV_TGbB_Ww4FnoB4fy88WkUx8s2JsFROs3ChWDg_8zvrF2176nXv2DDBhpNWzkKnA/exec"
 SECRET_TOKEN = "mozariArviCHeaken#489salgaonkar*&+-64@@##owNFgekinngDDLJ56#&";
 st.set_page_config(page_title="GOVIND ENTERPRISES", page_icon="💧")
+if "ge_access_done" not in st.session_state:
+    st.session_state.ge_access_done = False
 
+if not st.session_state.ge_access_done:
+    st.title("GE Access")
+    st.caption("Welcome to Govind Enterprises")
+
+    login_type = st.radio(
+        "Choose Account",
+        ["Login", "Sign Up"],
+        horizontal=True
+    )
+
+    mobile = st.text_input(
+        "Mobile Number",
+        max_chars=10
+    )
+
+    if st.button("Continue"):
+        if len(mobile) == 10 and mobile.isdigit():
+            st.session_state.ge_access_done = True
+            st.rerun()
+        else:
+            st.warning("Enter valid 10 digit mobile number")
+
+    st.stop()
 st.title("💧 GOVIND ENTERPRISES")
 st.subheader("Pure Water, Doorstep Delivery")
 
