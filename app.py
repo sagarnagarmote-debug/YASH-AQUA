@@ -48,7 +48,10 @@ st.title("💧 GOVIND ENTERPRISES")
 st.subheader("Pure Water, Doorstep Delivery")
 
 st.write("Welcome to GOVIND ENTERPRISES")
-
+st.link_button(
+    "WhatsApp Order / Contact",
+    "https://wa.me/919405047707?text=Hello%20Govind%20Enterprises"
+)
 st.divider()
 
 st.header("Our Products")
