@@ -40,7 +40,9 @@ if not st.session_state.ge_access_done:
             st.rerun()
         else:
             st.warning("Enter valid 10 digit mobile number")
-
+    st.markdown(
+        "[Share App on WhatsApp](https://wa.me/?text=Welcome%20to%20Govind%20Enterprises)"
+    )
     st.stop()
 st.title("💧 GOVIND ENTERPRISES")
 st.subheader("Pure Water, Doorstep Delivery")
